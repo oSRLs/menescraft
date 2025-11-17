@@ -1,0 +1,2 @@
+# menescraft
+server
